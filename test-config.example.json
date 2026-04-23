@@ -1,0 +1,21 @@
+[
+  {
+    "path": "/api/users",
+    "method": "GET"
+  },
+  {
+    "path": "/api/users",
+    "method": "POST",
+    "data": {
+      "name": "John Doe",
+      "email": "john@example.com"
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  },
+  {
+    "path": "/api/users/123",
+    "method": "GET"
+  }
+]
